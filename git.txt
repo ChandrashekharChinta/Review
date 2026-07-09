@@ -1,0 +1,13 @@
+git init	->to initialize git in current file system
+git add .	->add all files from current directory to staging area
+git status	->to check the current status of folder , or current stages of files and folders
+git branch	->create new branch from the current branch
+git commit	->commits the files and folders into commited area
+git switch	->switches the branch from one to another
+git clone	->downloads the files and folders from repo
+git restore	->
+git switch -b	->create new and also switches to it
+git merge	->merges the different branch to current branch
+git push	->pushes the current files and folders repo
+
+

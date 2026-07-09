@@ -1,0 +1,28 @@
+pwd	 -> Used for print working directory , shows directory we are currently in.
+cd	 -> change directory,change to the source destination given.
+ls	 -> list of files and folders present in directory
+touch	 -> create files in directory , can create .txt , .log , .md files
+cat	 -> can read the content , if small content is present.
+cd ~	 -> changes directory to home folder
+cd .	 -> stays in current folder
+cd ..	 -> changes to parent folder 
+cd /	 -> changes directory to root folder
+nano	 -> can write text , or edit text files
+mkdir	->creates new directory 
+grep	->used to search text from files
+curl    -> download file from links , or from url
+man	->to check manul of all commands
+echo	->to print the given text
+chmod	->used to change the permission of file 
+ifconfig  ->comes under networking commands , can check ipaddrs and wkan and other network properties  
+rm	-> remove file , delete files
+mv	->move files or rename files
+head	->give the first  lines on text files, page by page , for long text
+tail	->can access the ending text of files
+ps	->used to see the current process run in the system
+apt-get	->downloads softwares or programs
+update	->checks for any updates available
+install	->installs the software or programs
+&	->used to open applications	ex.(firefox &)
+find	->find the files and folder from current directory
+sudo	->gives access as root user
